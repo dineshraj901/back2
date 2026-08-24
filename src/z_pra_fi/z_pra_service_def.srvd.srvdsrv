@@ -1,0 +1,4 @@
+@EndUserText.label: 'Z_PRA_Service_Def'
+define service Z_PRA_Service_Def {
+  expose Z_PRA_DD;
+}

@@ -1,0 +1,34 @@
+{
+  "formatVersion": "2",
+  "header": {
+    "description": "PRA FORM",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "appType": "ui5",
+    "catalogId": "SAP_TC_UI5_REPO_UIAD",
+    "targetMappingTitle": "PRA FORM"
+  },
+  "ui5AppDetails": {
+    "appId": "praform"
+  },
+  "navigation": {
+    "targetMappingId": "ZPRA_FORM_UI5R_TM",
+    "semanticObject": "ZPRA_FORM",
+    "action": "Display",
+    "desktop": true,
+    "tablet": true,
+    "phone": true
+  },
+  "tiles": [
+    {
+      "id": "ZPRA_FORM_UI5R_AL",
+      "tileType": "static",
+      "isDefault": true,
+      "standard": {
+        "title": "PRA FORM"
+      }
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+@EndUserText.label: 'AR aging service defnition'
+define service Z_AR_Ser_Def {
+  expose Z_AgingDD_view;
+}

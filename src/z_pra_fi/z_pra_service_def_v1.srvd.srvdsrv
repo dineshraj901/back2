@@ -1,0 +1,5 @@
+@EndUserText.label: 'Z_PRA_Service_Def_v1'
+define service Z_PRA_Service_Def_v1 {
+  expose Z_PRA_DD;
+  expose ZC_F4HELP as ZC_VALUERFQ;
+}

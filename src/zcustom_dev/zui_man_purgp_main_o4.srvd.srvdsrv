@@ -1,0 +1,11 @@
+@EndUserText: {
+  label: 'Service Definition for ZC_MAN_PURGP_MAIN'
+}
+@ObjectModel: {
+  leadingEntity: {
+    name: 'ZC_MAN_PURGP_MAIN'
+  }
+}
+define service ZUI_MAN_PURGP_MAIN_O4 provider contracts odata_v4_ui {
+  expose ZC_MAN_PURGP_MAIN;
+}

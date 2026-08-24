@@ -1,0 +1,10 @@
+@EndUserText.label: 'SERVICE MAN - REQGET'
+define service ZSER_REQGET {
+  expose ZC_REQGET;
+  expose zc_valuereq;
+  expose ZC_H_MAN;
+  expose ZC_I_MAN;
+  expose ZC_rel_Strategy;
+  expose ZC_MAN_PURGP_MAIN;
+  expose ZC_VALID_RFQAGAIN;
+}

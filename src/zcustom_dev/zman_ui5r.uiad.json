@@ -1,0 +1,35 @@
+{
+  "formatVersion": "2",
+  "header": {
+    "description": "An SAP Fiori application.",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "appType": "ui5",
+    "catalogId": "SAP_TC_UI5_REPO_UIAD",
+    "targetMappingTitle": "Management Approval Note"
+  },
+  "ui5AppDetails": {
+    "appId": "managementapproval"
+  },
+  "navigation": {
+    "targetMappingId": "UI5R_FED890E73F0EE06CE0E57605E6640892C8A20875_TM",
+    "semanticObject": "ZMAN",
+    "action": "Display",
+    "desktop": true,
+    "tablet": true,
+    "phone": true
+  },
+  "tiles": [
+    {
+      "id": "UI5R_FED890E73F0EE06CE0E57605E6640892C8A20875_AL",
+      "tileType": "static",
+      "isDefault": true,
+      "standard": {
+        "title": "Management Approval Note",
+        "subtitle": "MAN"
+      }
+    }
+  ]
+}

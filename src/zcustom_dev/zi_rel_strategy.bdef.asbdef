@@ -1,0 +1,14 @@
+managed implementation in class zbp_i_rel_strategy unique;
+//strict ( 2 );
+
+define behavior for ZI_rel_Strategy //alias <alias_name>
+persistent table zman_rel_strateg
+lock master
+authorization master ( instance )
+//etag master <field_name>
+{
+  create ( authorization : global );
+  update;
+  delete;
+  field ( readonly ) Man, RfqNo, PurGrp, LevelNo;
+}

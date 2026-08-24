@@ -1,0 +1,6 @@
+@EndUserText.label: 'ZC_TESTING_TMG'
+@MappingRole: true
+define role ZC_TESTING_TMG {
+  grant select on ZC_TESTING_TMG
+  where INHERITING CONDITIONS FROM ENTITY ZR_TESTING_TMG REPLACING { ROOT WITH _BaseEntity };
+}

@@ -1,0 +1,46 @@
+@Metadata.layer: #CORE
+annotate entity ZC_APPROVALREPORT
+    with 
+{
+@UI.lineItem: [ {
+    position: 10 
+  } ]
+ Man;
+ @UI.lineItem: [ {
+    position: 20 
+  } ]
+ RfqNo;
+ @UI.lineItem: [ {
+    position: 30 
+  } ]
+ LevelNo;
+ @UI.lineItem: [ {
+    position: 40 
+  } ]
+ Status;
+ @UI.lineItem: [ {
+    position: 50 
+  } ]
+ ApprovedBy;
+ @UI.lineItem: [ {
+    position: 60 
+  } ]
+ Approvername;
+ @UI.lineItem: [ {
+    position: 70 
+  } ]
+ Purchasinggroup;
+ @UI.lineItem: [ {
+    position: 80 
+  } ]
+ ApprovedOn;
+ @UI.lineItem: [ {
+    position: 90 
+  } ]
+ ChangeOn;
+ @UI.lineItem: [ {
+    position: 100 
+  } ]
+ ChangeBy;
+    
+}

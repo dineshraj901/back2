@@ -1,0 +1,5 @@
+@EndUserText.label: 'NFA Form Sevice'
+define service ZNFA_FORM_SRV {
+  expose ZC_NFA_POST_SAVE      as PostHeader;
+  expose ZC_NFA_POST_ITEM_SAVE as PostItem;
+}

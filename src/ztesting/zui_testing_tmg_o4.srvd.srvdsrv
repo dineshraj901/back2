@@ -1,0 +1,11 @@
+@EndUserText: {
+  label: 'Service Definition for ZC_TESTING_TMG'
+}
+@ObjectModel: {
+  leadingEntity: {
+    name: 'ZC_TESTING_TMG'
+  }
+}
+define service ZUI_TESTING_TMG_O4 provider contracts odata_v4_ui {
+  expose ZC_TESTING_TMG;
+}

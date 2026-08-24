@@ -1,0 +1,55 @@
+managed implementation in class ZBP_R_PRA_APPROVAL unique;
+strict ( 2 );
+with draft;
+extensible;
+define behavior for ZR_PRA_APPROVAL alias ZrPraApproval
+persistent table ZPRA_APPROVAL
+extensible
+draft table ZPRA_APPROVAL_D
+etag master ChangeOn
+lock master total etag ChangeOn
+authorization master( global )
+{
+  field ( mandatory : create )
+   Purchasinggroup,
+   Users,
+   LevelNo;
+
+  field ( readonly )
+   CreatedBy,
+   CreatedOn,
+   ChangeOn,
+   ChangeBy;
+
+  field ( readonly : update )
+   Purchasinggroup,
+   Users,
+   LevelNo;
+
+
+  create;
+  update;
+  delete;
+
+  draft action Activate optimized;
+  draft action Discard;
+  draft action Edit;
+  draft action Resume;
+  draft determine action Prepare;
+
+
+ determination update_name on modify { field UserName; }
+
+  mapping for ZPRA_APPROVAL corresponding extensible
+  {
+    Purchasinggroup = PURCHASINGGROUP;
+    Users = USERS;
+    LevelNo = LEVEL_NO;
+    UserName = USER_NAME;
+    CreatedBy = CREATED_BY;
+    CreatedOn = CREATED_ON;
+    ChangeOn = CHANGE_ON;
+    ChangeBy = CHANGE_BY;
+  }
+
+}

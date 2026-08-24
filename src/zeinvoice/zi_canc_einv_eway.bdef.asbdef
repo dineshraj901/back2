@@ -1,0 +1,33 @@
+managed implementation in class zbp_i_canc_einv_eway unique;
+//strict ( 2 );
+
+define behavior for ZI_CANC_EINV_EWAY //alias <alias_name>
+persistent table zdb_einv_resp
+lock master
+authorization master ( instance )
+//etag master <field_name>
+{
+  //  create ( authorization : global );
+  //  update;
+  //  delete;
+  //  field ( readonly ) Docno;
+  action ( features : instance ) CancEinv result [1] $self;
+  action ( features : instance ) CancEway result [1] $self;
+
+  mapping for zdb_einv_resp
+    {
+      Docno        = docno;
+      Docdate      = docdate;
+      Irn          = irn;
+      Message      = message;
+      Einvstatus   = einvstatus;
+      Ewaystatus   = ewaystatus;
+      Einvcancdate = einvcancdate;
+      Einvcanctime = einvcanctime;
+      Ewaycancdate = ewaycancdate;
+      Ewaycanctime = ewaycanctime;
+      Signedqrcode = signedqrcode;
+      Ackno = ackno;
+      Ackdate = ackdate;
+    }
+}

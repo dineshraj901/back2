@@ -1,0 +1,11 @@
+{
+  "formatVersion": "1",
+  "header": {
+    "description": "SAP Object Node Type ZNFA_RELEASE_STG",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "name": "ZNFA_RELEASE_STG",
+  "sapObjectType": "ZNFA_RELEASE_STG",
+  "rootNode": true
+}

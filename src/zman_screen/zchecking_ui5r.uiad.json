@@ -1,0 +1,34 @@
+{
+  "formatVersion": "2",
+  "header": {
+    "description": "checkinh",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "appType": "ui5",
+    "catalogId": "SAP_TC_UI5_REPO_UIAD",
+    "targetMappingTitle": "CHECKING"
+  },
+  "ui5AppDetails": {
+    "appId": "checking"
+  },
+  "navigation": {
+    "targetMappingId": "UI5R_8A124C871A7F4B8A6A2174B2D246B6D866C9BE17_TM",
+    "semanticObject": "ZCHECKING",
+    "action": "CHANGE",
+    "desktop": true,
+    "tablet": true,
+    "phone": true
+  },
+  "tiles": [
+    {
+      "id": "UI5R_8A124C871A7F4B8A6A2174B2D246B6D866C9BE17_AL",
+      "tileType": "static",
+      "isDefault": true,
+      "standard": {
+        "title": "CHECKING"
+      }
+    }
+  ]
+}

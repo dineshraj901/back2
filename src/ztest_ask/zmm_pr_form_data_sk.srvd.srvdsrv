@@ -1,0 +1,5 @@
+@EndUserText.label: 'Service Definition Header'
+define service ZMM_PR_FORM_DATA_SK {
+  expose ZMM_C_PrHeader_SK;
+  expose ZMM_C_PrItem_SK;
+}

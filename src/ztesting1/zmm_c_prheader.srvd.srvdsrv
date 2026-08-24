@@ -1,0 +1,5 @@
+@EndUserText.label: 'HEADER FORMS'
+define service ZMM_C_PRHEADER {
+  expose ZC_HEADER_TESTFORM;
+  expose zc_item_testform;
+}

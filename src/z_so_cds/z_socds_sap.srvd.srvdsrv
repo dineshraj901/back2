@@ -1,0 +1,4 @@
+@EndUserText.label: 'SAP View'
+define service Z_SOCDS_SAP {
+  expose Z_SalesOreder;
+}

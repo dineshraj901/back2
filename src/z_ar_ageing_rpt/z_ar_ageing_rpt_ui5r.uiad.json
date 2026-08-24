@@ -1,0 +1,35 @@
+{
+  "formatVersion": "2",
+  "header": {
+    "description": "An SAP Fiori application.",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "appType": "ui5",
+    "catalogId": "SAP_TC_UI5_REPO_UIAD",
+    "targetMappingTitle": "Customer Aging"
+  },
+  "ui5AppDetails": {
+    "appId": "customeraging"
+  },
+  "navigation": {
+    "targetMappingId": "UI5R_2EE4944CB6FCB6AAA448DB526533CEA224142BC2_TM",
+    "semanticObject": "Z_AR_AGEING_RPT",
+    "action": "display",
+    "desktop": true,
+    "tablet": true,
+    "phone": true
+  },
+  "tiles": [
+    {
+      "id": "UI5R_2EE4944CB6FCB6AAA448DB526533CEA224142BC2_AL",
+      "tileType": "static",
+      "isDefault": true,
+      "standard": {
+        "title": "Customer Aging",
+        "subtitle": "Report"
+      }
+    }
+  ]
+}

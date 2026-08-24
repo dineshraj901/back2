@@ -1,0 +1,34 @@
+{
+  "formatVersion": "2",
+  "header": {
+    "description": "TESTING",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "appType": "ui5",
+    "catalogId": "SAP_TC_UI5_REPO_UIAD",
+    "targetMappingTitle": "TMG"
+  },
+  "ui5AppDetails": {
+    "appId": "ztesting"
+  },
+  "navigation": {
+    "targetMappingId": "UI5R_2121130D9AE9751A8D92B502A69F9AF5BC8C1308_TM",
+    "semanticObject": "ZTETSING",
+    "action": "DISPLAY",
+    "desktop": true,
+    "tablet": true,
+    "phone": true
+  },
+  "tiles": [
+    {
+      "id": "UI5R_2121130D9AE9751A8D92B502A69F9AF5BC8C1308_AL",
+      "tileType": "static",
+      "isDefault": true,
+      "standard": {
+        "title": "TMG"
+      }
+    }
+  ]
+}

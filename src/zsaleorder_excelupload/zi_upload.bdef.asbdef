@@ -1,0 +1,25 @@
+managed implementation in class zbp_i_upload unique;
+//strict ( 2 );
+
+define behavior for ZI_UPLOAD //alias <alias_name>
+persistent table ztesting_tmg
+lock master
+authorization master ( instance )
+//etag master <field_name>
+{
+  create ( authorization : global );
+  update;
+  delete;
+  field ( readonly ) Slno;
+//static action ExcelUpload deep parameter ZRK_D_UPLOAD_EXCEL ;
+
+
+  mapping for ztesting_tmg {
+  Slno = slno;
+  Name = name;
+  CreatedOn = created_on;
+  ChangeBy = change_by;
+  CreatedBy = created_by;
+  ChangeOn = change_on;
+  }
+}

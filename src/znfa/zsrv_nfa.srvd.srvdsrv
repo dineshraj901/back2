@@ -1,0 +1,9 @@
+@EndUserText.label: 'Service Definition'
+define service ZSRV_NFA {
+  expose ZC_PUR             as PurchaseOrderHeader;
+  expose ZC_PUR_REQ         as PurchaseRequisitionHeader;
+  expose ZC_PUR_ITEM        as PurchaseOrderItem;
+  expose ZC_PUR_PRICE       as PurchasePrice;
+  expose ZC_UOM             as UnitOfMeasure;
+  expose ZC_NFA_RELEASE_STG as Release_stg;
+}

@@ -1,0 +1,39 @@
+unmanaged implementation in class zbp_i_man_app_h unique;
+//strict ( 2 );
+
+define behavior for ZI_MAN_APP_H //alias <alias_name>
+//late numbering
+lock master
+authorization master ( instance )
+//etag master <field_name>
+{
+  create ( authorization : global );
+  update;
+  delete;
+  field ( readonly ) Man, Rfqno, Purchasinggroup;
+  association _item { create; }
+}
+
+define behavior for ZI_MAN_APP_I //alias <alias_name>
+//late numbering
+lock dependent by _HEADER
+authorization dependent by _HEADER
+//etag master <field_name>
+{
+  update;
+  delete;
+  field ( readonly ) Man, RfqNo, Purchasinggroup, LevelNo , approval_no;
+  association _HEADER;
+//  mapping for ZI_MAN_APP_I {
+//
+//  ApprovedOn = ApprovedOn;
+//  ApprovedBy = ApprovedBy;
+//  ApproverName = ApproverName;
+//  ChangeBy = ChangeBy;
+//  ChangeOn = ChangeOn;
+//  LevelNo = LevelNo;
+//  Purchasinggroup = Purchasinggroup;
+//  Status = Status;
+//
+//  }
+}

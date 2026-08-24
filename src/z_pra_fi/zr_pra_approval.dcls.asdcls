@@ -1,0 +1,6 @@
+@EndUserText.label: 'ZR_PRA_APPROVAL'
+@MappingRole: true
+define role ZR_PRA_APPROVAL {
+  grant select on ZR_PRA_APPROVAL
+  where TRUE;
+}

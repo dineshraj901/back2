@@ -1,0 +1,56 @@
+managed implementation in class ZBP_R_NFA_RELEASE_STG unique;
+//strict ( 2 );
+with draft;
+//extensible;
+define behavior for ZR_NFA_RELEASE_STG alias ZrNfaReleaseStg
+persistent table ZNFA_RELEASE_STG
+//extensible
+draft table ZNFA_RLASE_STG_D
+etag master ChangeOn
+lock master total etag ChangeOn
+authorization master( global )
+{
+  field ( mandatory : create )
+   Purchasinggroup,
+   Users,
+   LevelNo;
+
+  field ( readonly )
+   CreatedBy,
+   CreatedOn,
+   ChangeOn,
+   ChangeBy;
+
+  field ( readonly : update )
+   Purchasinggroup,
+   Users,
+   LevelNo;
+
+  field ( readonly ) UserName;
+
+  determination updateusername on modify { field UserName;  update; create; }
+
+
+  create;
+  update;
+  delete;
+
+  draft action Activate optimized;
+  draft action Discard;
+  draft action Edit;
+  draft action Resume;
+  draft determine action Prepare;
+
+  mapping for ZNFA_RELEASE_STG corresponding //extensible
+  {
+    Purchasinggroup = PURCHASINGGROUP;
+    Users = USERS;
+    LevelNo = LEVEL_NO;
+    UserName = USER_NAME;
+    CreatedBy = CREATED_BY;
+    CreatedOn = CREATED_ON;
+    ChangeOn = CHANGE_ON;
+    ChangeBy = CHANGE_BY;
+  }
+
+}

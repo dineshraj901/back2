@@ -1,0 +1,6 @@
+@EndUserText.label: 'MAN : SERVICE FORM'
+define service ZSRV_FORMS_MAN {
+  expose ZC_MAN_FORMS;
+  expose ZC_MAN_FORMS_ITEM;
+  expose ZC_MAN_SUPPLIER_SUPPLIER as Supplier;
+}

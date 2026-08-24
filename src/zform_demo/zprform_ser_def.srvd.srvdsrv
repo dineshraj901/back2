@@ -1,0 +1,6 @@
+@EndUserText.label: 'PR Form Service Definition'
+@ObjectModel.leadingEntity.name: 'ZMM_C_PRHEADER'
+define service ZPRFORM_SER_DEF {
+  expose ZMM_C_PRHEADER as Header;
+  expose ZMM_C_PRITEM   as Item;
+}

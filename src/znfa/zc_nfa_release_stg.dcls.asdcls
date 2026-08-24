@@ -1,0 +1,6 @@
+@EndUserText.label: 'ZC_NFA_RELEASE_STG'
+@MappingRole: true
+define role ZC_NFA_RELEASE_STG {
+  grant select on ZC_NFA_RELEASE_STG
+  where INHERITING CONDITIONS FROM ENTITY ZR_NFA_RELEASE_STG REPLACING { ROOT WITH _BaseEntity };
+}

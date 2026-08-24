@@ -1,0 +1,34 @@
+{
+  "formatVersion": "2",
+  "header": {
+    "description": "{{appDescription}}",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "appType": "ui5",
+    "catalogId": "SAP_TC_UI5_REPO_UIAD",
+    "targetMappingTitle": "Customer Aging Report-Due Date"
+  },
+  "ui5AppDetails": {
+    "appId": "fi"
+  },
+  "navigation": {
+    "targetMappingId": "UI5R_EBD7D1C0502F0D668A092EE59448499532CF60FF_TM",
+    "semanticObject": "Finance",
+    "action": "Query",
+    "desktop": true,
+    "tablet": true,
+    "phone": true
+  },
+  "tiles": [
+    {
+      "id": "UI5R_EBD7D1C0502F0D668A092EE59448499532CF60FF_AL",
+      "tileType": "static",
+      "isDefault": true,
+      "standard": {
+        "title": "Customer Aging Report-Due Date"
+      }
+    }
+  ]
+}

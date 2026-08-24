@@ -1,0 +1,6 @@
+@EndUserText.label: 'ZR_MAN_PURGP_MAIN'
+@MappingRole: true
+define role ZR_MAN_PURGP_MAIN {
+  grant select on ZR_MAN_PURGP_MAIN
+  where TRUE;
+}

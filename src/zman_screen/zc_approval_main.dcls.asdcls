@@ -1,0 +1,6 @@
+@EndUserText.label: 'ZC_APPROVAL_MAIN'
+@MappingRole: true
+define role ZC_APPROVAL_MAIN {
+  grant select on ZC_APPROVAL_MAIN
+  where INHERITING CONDITIONS FROM ENTITY ZR_APPROVAL_MAIN REPLACING { ROOT WITH _BaseEntity };
+}

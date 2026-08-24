@@ -1,0 +1,52 @@
+managed implementation in class ZBP_R_APPROVAL_MAIN unique;
+strict ( 2 );
+with draft;
+extensible;
+define behavior for ZR_APPROVAL_MAIN alias ZrApprovalMain
+persistent table ZAPPROVAL_MAIN
+extensible
+draft table ZAPPROVAL_MAIN_D
+etag master ChangeOn
+lock master total etag ChangeOn
+authorization master( global )
+{
+  field ( mandatory : create )
+   Purchasinggroup,
+   Users,
+   LevelNo;
+
+  field ( readonly )
+   CreatedBy,
+   CreatedOn,
+   ChangeOn,
+   ChangeBy;
+
+  field ( readonly : update )
+   Purchasinggroup,
+   Users,
+   LevelNo;
+
+
+  create;
+  update;
+  delete;
+
+  draft action Activate optimized;
+  draft action Discard;
+  draft action Edit;
+  draft action Resume;
+  draft determine action Prepare;
+determination updatename on save { field UserName; }
+  mapping for ZAPPROVAL_MAIN corresponding extensible
+  {
+    Purchasinggroup = PURCHASINGGROUP;
+    Users = users;
+    LevelNo = LEVEL_NO;
+    UserName = USER_NAME;
+    CreatedBy = CREATED_BY;
+    CreatedOn = CREATED_ON;
+    ChangeOn = CHANGE_ON;
+    ChangeBy = CHANGE_BY;
+  }
+
+}

@@ -1,0 +1,14 @@
+unmanaged implementation in class zbp_pra_datadef unique;
+//strict ( 2 );
+
+define behavior for Z_PRA_DataDef //alias <alias_name>
+//late numbering
+lock master
+authorization master ( instance )
+//etag master <field_name>
+{
+  create ( authorization : global );
+  update;
+  delete;
+  field ( readonly ) pra_ref_no;
+}

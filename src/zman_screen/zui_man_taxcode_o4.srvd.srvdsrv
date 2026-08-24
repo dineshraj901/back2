@@ -1,0 +1,11 @@
+@EndUserText: {
+  label: 'Service Definition for ZC_MAN_TAXCODE'
+}
+@ObjectModel: {
+  leadingEntity: {
+    name: 'ZC_MAN_TAXCODE'
+  }
+}
+define service ZUI_MAN_TAXCODE_O4 provider contracts odata_v4_ui {
+  expose ZC_MAN_TAXCODE;
+}

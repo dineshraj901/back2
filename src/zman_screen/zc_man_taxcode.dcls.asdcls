@@ -1,0 +1,6 @@
+@EndUserText.label: 'ZC_MAN_TAXCODE'
+@MappingRole: true
+define role ZC_MAN_TAXCODE {
+  grant select on ZC_MAN_TAXCODE
+  where INHERITING CONDITIONS FROM ENTITY ZR_MAN_TAXCODE REPLACING { ROOT WITH _BaseEntity };
+}

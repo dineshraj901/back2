@@ -1,0 +1,27 @@
+unmanaged implementation in class zbp_i_pra_app_h unique;
+//strict ( 2 );
+
+define behavior for ZI_PRA_APP_H //alias <alias_name>
+//late numbering
+lock master
+authorization master ( instance )
+//etag master <field_name>
+{
+  create ( authorization : global );
+  update;
+  delete;
+  field ( readonly ) PraRefNo, Purchasinggroup, InvoiceNo, ApprovalNo;
+  association _item { create; }
+}
+
+define behavior for ZI_PRA_APP_I //alias <alias_name>
+//late numbering
+lock dependent by _header
+authorization dependent by _header
+//etag master <field_name>
+{
+  update;
+  delete;
+  field ( readonly ) PraRefNo, Purchasinggroup, LevelNo, InvoiceNo, ApprovalNo;
+  association _header;
+}

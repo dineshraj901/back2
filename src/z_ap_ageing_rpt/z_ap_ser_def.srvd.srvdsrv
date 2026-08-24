@@ -1,0 +1,4 @@
+@EndUserText.label: 'AP Aging Service defintion'
+define service Z_AP_Ser_Def {
+  expose Z_AP_AgingDD_view;
+}

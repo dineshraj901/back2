@@ -1,0 +1,110 @@
+@Metadata.layer: #CORE
+@UI.headerInfo.title.type: #STANDARD
+@UI.headerInfo.title.value: 'Slno'
+@UI.headerInfo.description.type: #STANDARD
+@UI.headerInfo.description.value: 'Slno'
+annotate view ZC_TESTING_TMG with
+{
+  @EndUserText.label: 'Slno'
+  @UI.facet: [ {
+    label: 'General Information', 
+    id: 'GeneralInfo', 
+    purpose: #STANDARD, 
+    position: 10 , 
+    type: #IDENTIFICATION_REFERENCE
+  } ]
+  @UI.identification: [ {
+    position: 10 , 
+    label: 'Slno'
+  } ]
+  @UI.lineItem: [ {
+    position: 10 , 
+    label: 'Slno'
+  } ]
+  @UI.selectionField: [ {
+    position: 10 
+  } ]
+  Slno;
+  
+  @EndUserText.label: 'Name'
+  @UI.identification: [ {
+    position: 20 , 
+    label: 'Name'
+  } ]
+  @UI.lineItem: [ {
+    position: 20 , 
+    label: 'Name'
+  } ]
+  @UI.selectionField: [ {
+    position: 20 
+  } ]
+  Name;
+  
+  @UI.identification: [ {
+    position: 30 
+  } ]
+  @UI.lineItem: [ {
+    position: 30 
+  } ]
+  @UI.selectionField: [ {
+    position: 30 
+  } ]
+  CreatedBy;
+  
+  @UI.identification: [ {
+    position: 40 
+  } ]
+  @UI.lineItem: [ {
+    position: 40 
+  } ]
+  @UI.selectionField: [ {
+    position: 40 
+  } ]
+  CreatedOn;
+  
+  @UI.identification: [ {
+    position: 50 
+  } ]
+  @UI.lineItem: [ {
+    position: 50 
+  } ]
+  @UI.selectionField: [ {
+    position: 50 
+  } ]
+  ChangeOn;
+  
+  @UI.identification: [ {
+    position: 60 
+  } ]
+  @UI.lineItem: [ {
+    position: 60 
+  } ]
+  @UI.selectionField: [ {
+    position: 60 
+  } ]
+  ChangeBy;
+  
+//  @EndUserText.label: '_BaseEntity'
+//  @UI.identification: [ {
+//    position: 70 , 
+//    label: '_BaseEntity'
+//  } ]
+////  @UI.lineItem: [ {
+//    position: 70 , 
+//    label: '_BaseEntity'
+//  } ]
+
+  @UI.lineItem: [{
+    type: #FOR_ACTION,
+    dataAction: 'ExcelUpload',
+    label: 'Excel Upload',
+    position: 80
+  }]
+//  @UI.selectionField: [ {
+//    position: 70 
+//  } ]
+  
+  
+  
+  _BaseEntity;
+}

@@ -1,0 +1,4 @@
+@EndUserText.label: 'Service defn.-can einv,eway'
+define service ZSD_CANC_EINV_EWAY {
+  expose ZC_CAN_EINV_EWAY;
+}

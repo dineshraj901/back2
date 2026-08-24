@@ -1,0 +1,11 @@
+{
+  "formatVersion": "1",
+  "header": {
+    "description": "SAP Object Node Type ZMAN_TAXCODE",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "name": "ZMAN_TAXCODE",
+  "sapObjectType": "ZMAN_TAXCODE",
+  "rootNode": true
+}

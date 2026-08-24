@@ -1,0 +1,4 @@
+@EndUserText.label: 'MAN MASTER SERVICE DEFINITION'
+define service ZSEV_MAN_MASTER {
+  expose ZC_H_MAN;
+}

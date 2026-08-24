@@ -1,0 +1,6 @@
+@EndUserText.label: 'APPROVAL REPORT- SERVICE DEFINITION'
+define service ZSRV_APPROVALREPORT {
+  expose ZC_APPROVALREPORT;
+  expose ZC_HEAD_MAN;
+  expose ZC_ITEM_MAN;
+}

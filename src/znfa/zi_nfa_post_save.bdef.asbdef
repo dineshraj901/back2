@@ -1,0 +1,27 @@
+unmanaged implementation in class zbp_i_nfa_post_save unique;
+//strict ( 2 );
+
+define behavior for ZI_NFA_POST_SAVE //alias <alias_name>
+//late numbering
+lock master
+authorization master ( instance )
+//etag master <field_name>
+{
+  create ( authorization : global );
+  update;
+  delete;
+  field ( readonly ) Nfa, Purchasedoc;
+  association _Item { create; }
+}
+
+define behavior for ZI_NFA_POST_ITEM_SAVE //alias <alias_name>
+//late numbering
+lock dependent by _Header
+authorization dependent by _Header
+//etag master <field_name>
+{
+  update;
+  delete;
+  field ( readonly ) Nfa, Purchasedoc, Purchasedocitem, Materialcode;
+  association _Header;
+}

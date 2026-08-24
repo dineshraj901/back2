@@ -1,0 +1,11 @@
+@EndUserText: {
+  label: 'Service Definition for ZC_APPROVAL_MAIN'
+}
+@ObjectModel: {
+  leadingEntity: {
+    name: 'ZC_APPROVAL_MAIN'
+  }
+}
+define service ZUI_APPROVAL_MAIN_O4 provider contracts odata_v4_ui {
+  expose ZC_APPROVAL_MAIN;
+}

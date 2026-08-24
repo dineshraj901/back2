@@ -1,0 +1,16 @@
+@EndUserText.label: 'MAN SCREEN DEVELOPMENT'
+define service ZSRV_MAN_SCREEN {
+  expose ZC_GETDATA;
+  expose ZC_VALUERFQ;
+  expose ZC_HEAD_MAN;
+  expose ZC_ITEM_MAN;
+  expose ZC_VALID_AGAINRFQ;
+  expose ZC_MAN_PURGP_MAIN;
+  expose ZC_MAN_APP_H;
+  expose ZC_MAN_APP_i;
+  expose ZC_APPROVAL_MAIN;
+  expose ZC_F4PAYMENTTERMS;
+  expose ZC_MAN_TAXCODE;
+  expose ZC_APPROVALREPORT;
+  expose ZC_REJECTION_HISTORY;
+}

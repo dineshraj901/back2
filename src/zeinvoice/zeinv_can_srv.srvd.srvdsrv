@@ -1,0 +1,4 @@
+@EndUserText.label: 'Service defn for Einvoice cancel'
+define service ZEINV_CAN_SRV {
+  expose ZC_Canc_Einv_Eway;
+}

@@ -1,0 +1,34 @@
+{
+  "formatVersion": "2",
+  "header": {
+    "description": "maintain man taxcode",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "appType": "ui5",
+    "catalogId": "SAP_TC_UI5_REPO_UIAD",
+    "targetMappingTitle": "MAN TAXCODE MAINTAIN"
+  },
+  "ui5AppDetails": {
+    "appId": "mantaxcode"
+  },
+  "navigation": {
+    "targetMappingId": "ZMAN_TAX_CODE_UI5R_TM",
+    "semanticObject": "ZMAN_TAX_CODE",
+    "action": "DISPLAY",
+    "desktop": true,
+    "tablet": true,
+    "phone": true
+  },
+  "tiles": [
+    {
+      "id": "ZMAN_TAX_CODE_UI5R_AL",
+      "tileType": "static",
+      "isDefault": true,
+      "standard": {
+        "title": "MAN TAXCODE MAINTAIN"
+      }
+    }
+  ]
+}

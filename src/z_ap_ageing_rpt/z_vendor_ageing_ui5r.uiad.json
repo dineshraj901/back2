@@ -1,0 +1,34 @@
+{
+  "formatVersion": "2",
+  "header": {
+    "description": "{{appDescription}}",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "appType": "ui5",
+    "catalogId": "SAP_TC_UI5_REPO_UIAD",
+    "targetMappingTitle": "Vendor Aging Report - Due Date"
+  },
+  "ui5AppDetails": {
+    "appId": "zfico"
+  },
+  "navigation": {
+    "targetMappingId": "UI5R_F3E6513A499B373B7E2E0EEFA0FB2350D48D36D3_TM",
+    "semanticObject": "debtors",
+    "action": "query",
+    "desktop": true,
+    "tablet": true,
+    "phone": true
+  },
+  "tiles": [
+    {
+      "id": "UI5R_F3E6513A499B373B7E2E0EEFA0FB2350D48D36D3_AL",
+      "tileType": "static",
+      "isDefault": true,
+      "standard": {
+        "title": "Vendor Aging Report - Due Date"
+      }
+    }
+  ]
+}

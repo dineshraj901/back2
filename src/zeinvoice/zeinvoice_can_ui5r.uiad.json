@@ -1,0 +1,34 @@
+{
+  "formatVersion": "2",
+  "header": {
+    "description": "cancel einvoice",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "appType": "ui5",
+    "catalogId": "SAP_TC_UI5_REPO_UIAD",
+    "targetMappingTitle": "E-Invoice Cancellation - Form"
+  },
+  "ui5AppDetails": {
+    "appId": "cancel_einvoice"
+  },
+  "navigation": {
+    "targetMappingId": "UI5R_0CDEEBB77E69FEAD364ED92C3F255822E913E0D1_TM",
+    "semanticObject": "ZEINVOICE_CAN",
+    "action": "Display",
+    "desktop": true,
+    "tablet": true,
+    "phone": true
+  },
+  "tiles": [
+    {
+      "id": "UI5R_0CDEEBB77E69FEAD364ED92C3F255822E913E0D1_AL",
+      "tileType": "static",
+      "isDefault": true,
+      "standard": {
+        "title": "E-Invoice Cancellation - Form"
+      }
+    }
+  ]
+}

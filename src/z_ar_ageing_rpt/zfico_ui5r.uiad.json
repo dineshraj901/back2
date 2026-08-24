@@ -1,0 +1,34 @@
+{
+  "formatVersion": "2",
+  "header": {
+    "description": "customeroutstanding",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "appType": "ui5",
+    "catalogId": "SAP_TC_UI5_REPO_UIAD",
+    "targetMappingTitle": "Customer Aging Report"
+  },
+  "ui5AppDetails": {
+    "appId": "fico"
+  },
+  "navigation": {
+    "targetMappingId": "UI5R_8F99F2B8BBDBBEB76BD416CF7819F345A346A3D5_TM",
+    "semanticObject": "zfico",
+    "action": "query",
+    "desktop": true,
+    "tablet": true,
+    "phone": true
+  },
+  "tiles": [
+    {
+      "id": "UI5R_8F99F2B8BBDBBEB76BD416CF7819F345A346A3D5_AL",
+      "tileType": "static",
+      "isDefault": true,
+      "standard": {
+        "title": "Customer Aging Report"
+      }
+    }
+  ]
+}

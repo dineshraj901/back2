@@ -1,0 +1,8 @@
+projection;
+//strict ( 2 );
+
+define behavior for ZC_CAN_EINV_EWAY //alias <alias_name>
+{
+  use action CancEinv;
+  use action CancEway;
+}

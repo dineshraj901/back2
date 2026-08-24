@@ -1,0 +1,22 @@
+CLASS ztest1_clsas DEFINITION
+  PUBLIC
+  FINAL
+  CREATE PUBLIC .
+
+  PUBLIC SECTION.
+  metHODS testing.
+  PROTECTED SECTION.
+  PRIVATE SECTION.
+ENDCLASS.
+
+
+
+CLASS ZTEST1_CLSAS IMPLEMENTATION.
+
+
+METHOD testing.
+data : a type i.
+a = 10.
+
+endmethod.
+ENDCLASS.

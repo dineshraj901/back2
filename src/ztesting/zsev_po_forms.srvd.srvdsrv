@@ -1,0 +1,5 @@
+@EndUserText.label: 'FORMS PO SEV'
+define service ZSEV_PO_FORMS {
+  expose ZSAC_PO_FORM   as PO_FORM;
+  expose ZC_TESTING_TMG;
+}

@@ -1,0 +1,51 @@
+managed implementation in class ZBP_R_MAN_PURGP_MAIN unique;
+strict ( 2 );
+with draft;
+extensible;
+define behavior for ZR_MAN_PURGP_MAIN alias ZrManPurgpMain
+persistent table ZMAN_PURGP_MAIN
+extensible
+draft table ZMAN_PRGP_MAIN_D
+etag master ChangeOn
+lock master total etag ChangeOn
+authorization master( global )
+{
+  field ( mandatory : create )
+   Purchasinggroup,
+   Users;
+  // level_wise;
+
+  field ( readonly )
+   CreatedBy,
+   CreatedOn,
+   ChangeOn,
+   ChangeBy;
+
+  field ( readonly : update )
+   Purchasinggroup,
+   Users;
+   //level_wise;
+
+
+  create;
+  update;
+  delete;
+
+  draft action Activate optimized;
+  draft action Discard;
+  draft action Edit;
+  draft action Resume;
+  draft determine action Prepare;
+
+  mapping for ZMAN_PURGP_MAIN corresponding extensible
+  {
+    Purchasinggroup = PURCHASINGGROUP;
+    Users = USERS;
+    level_wise = level_no;
+    CreatedBy = CREATED_BY;
+    CreatedOn = CREATED_ON;
+    ChangeOn = CHANGE_ON;
+    ChangeBy = CHANGE_BY;
+  }
+
+}

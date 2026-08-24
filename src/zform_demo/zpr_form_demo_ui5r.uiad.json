@@ -1,0 +1,34 @@
+{
+  "formatVersion": "2",
+  "header": {
+    "description": "PR Form Demo",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "appType": "ui5",
+    "catalogId": "SAP_TC_UI5_REPO_UIAD",
+    "targetMappingTitle": "PR Form Test"
+  },
+  "ui5AppDetails": {
+    "appId": "zpr_form_demo"
+  },
+  "navigation": {
+    "targetMappingId": "UI5R_7683CD9D4EEE979E6C7768B909612A1544EE1B34_TM",
+    "semanticObject": "ZPR_Form_Demo",
+    "action": "display",
+    "desktop": true,
+    "tablet": true,
+    "phone": true
+  },
+  "tiles": [
+    {
+      "id": "UI5R_7683CD9D4EEE979E6C7768B909612A1544EE1B34_AL",
+      "tileType": "static",
+      "isDefault": true,
+      "standard": {
+        "title": "PR Form Test"
+      }
+    }
+  ]
+}

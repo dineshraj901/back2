@@ -1,0 +1,11 @@
+@EndUserText: {
+  label: 'Service Definition for ZC_NFA_RELEASE_STG'
+}
+@ObjectModel: {
+  leadingEntity: {
+    name: 'ZC_NFA_RELEASE_STG'
+  }
+}
+define service ZUI_NFA_RELEASE_STG_O4 provider contracts odata_v4_ui {
+  expose ZC_NFA_RELEASE_STG;
+}

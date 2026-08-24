@@ -1,0 +1,6 @@
+@EndUserText.label: 'ZR_NFA_RELEASE_STG'
+@MappingRole: true
+define role ZR_NFA_RELEASE_STG {
+  grant select on ZR_NFA_RELEASE_STG
+  where TRUE;
+}

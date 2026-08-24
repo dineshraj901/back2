@@ -1,0 +1,11 @@
+@EndUserText: {
+  label: 'Service Definition for ZC_PRA_APPROVAL'
+}
+@ObjectModel: {
+  leadingEntity: {
+    name: 'ZC_PRA_APPROVAL'
+  }
+}
+define service ZUI_PRA_APPROVAL_O4 provider contracts odata_v4_ui {
+  expose ZC_PRA_APPROVAL;
+}

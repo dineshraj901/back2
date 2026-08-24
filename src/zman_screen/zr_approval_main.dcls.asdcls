@@ -1,0 +1,6 @@
+@EndUserText.label: 'ZR_APPROVAL_MAIN'
+@MappingRole: true
+define role ZR_APPROVAL_MAIN {
+  grant select on ZR_APPROVAL_MAIN
+  where TRUE;
+}

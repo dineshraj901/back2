@@ -1,0 +1,35 @@
+{
+  "formatVersion": "2",
+  "header": {
+    "description": "An SAP Fiori application.",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "appType": "ui5",
+    "catalogId": "SAP_TC_UI5_REPO_UIAD",
+    "targetMappingTitle": "MAN Approvals"
+  },
+  "ui5AppDetails": {
+    "appId": "manapprovalspending"
+  },
+  "navigation": {
+    "targetMappingId": "ZMAN_APP_RPT_UI5R_TM",
+    "semanticObject": "ZMAN_APP_RPT",
+    "action": "Display",
+    "desktop": true,
+    "tablet": true,
+    "phone": true
+  },
+  "tiles": [
+    {
+      "id": "ZMAN_APP_RPT_UI5R_AL",
+      "tileType": "static",
+      "isDefault": true,
+      "standard": {
+        "title": "MAN Approvals",
+        "subtitle": "Pending"
+      }
+    }
+  ]
+}

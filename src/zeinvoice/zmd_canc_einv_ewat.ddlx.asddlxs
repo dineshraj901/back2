@@ -1,0 +1,70 @@
+@Metadata.layer:#CORE
+@UI.headerInfo: {
+  typeName: 'Cancel Einv and Way',
+  typeNamePlural: 'Cancel Einv and Eway',
+  title: {
+    type: #STANDARD
+  } }
+annotate view ZC_CAN_EINV_EWAY with
+{
+  @UI.lineItem: [
+    {  type: #FOR_ACTION, dataAction: 'CancEinv', label: 'Cancel Einvoice' },
+    {  type: #FOR_ACTION, dataAction: 'CancEway', label: 'Cancel Eway' }
+    ]
+  @UI.lineItem: [{ position : 09 }]
+//  @UI.identification: [{ position : 09 }]
+  //  @UI.selectionField: [{ position :10 }]
+  @EndUserText.label: 'CheckBox'
+  checkbox;
+  @UI.lineItem: [{ position : 10 }]
+//  @UI.identification: [{ position : 10 }]
+  @UI.selectionField: [{ position :10 }]
+  @EndUserText.label: 'Document Number'
+  @Consumption.valueHelpDefinition: [{ entity: { element: 'Docno', name: 'ZI_DOCNO' } }]
+  Docno;
+  @EndUserText.label: 'Document Date'
+  @UI.lineItem: [{ position : 20  }]
+//  @UI.identification: [{ position : 20 }]
+  @UI.selectionField: [{ position :20 }]
+//  @Consumption.valueHelpDefinition: [{ entity: { element: '' , name : '' } }]
+  Docdate;
+  @EndUserText.label: 'IRN Number'
+  @UI.lineItem: [{ position : 30  }]
+//  @UI.identification: [{ position : 30 }]
+  Irn;
+  @EndUserText.label: 'Message'
+  @UI.lineItem: [{ position : 40  }]
+//  @UI.identification: [{ position : 40 }]
+  Message;
+  @EndUserText.label: 'Einvoice Status'
+  @UI.lineItem: [{ position : 50  }]
+//  @UI.identification: [{ position : 50 }]
+  //  @UI.selectionField: [{ position :40 }]
+  Einvstatus;
+  @EndUserText.label: 'Eway Status'
+  @UI.lineItem: [{ position : 60  }]
+//  @UI.identification: [{ position : 60 }]
+  //  @UI.selectionField: [{ position :50 }]
+  Ewaystatus;
+  @EndUserText.label: 'Document Type'
+  @UI.selectionField: [{ position : 30 }]
+  @Consumption.valueHelpDefinition: [{ entity: { element: 'BillingDocumentType' , name : 'I_BillingDocumentType' } }]
+  BillingType;
+  @EndUserText.label: 'Einv Cancel Date'
+  @UI.lineItem: [{ position : 70  }]
+//  @UI.identification: [{ position : 70 }]
+  Einvcancdate;
+  @EndUserText.label: 'Einv Cancel Time'
+  @UI.lineItem: [{ position : 80  }]
+//  @UI.identification: [{ position : 80 }]
+  Einvcanctime;
+  @EndUserText.label: 'Eway Cancel Date'
+  @UI.lineItem: [{ position : 90  }]
+//  @UI.identification: [{ position : 90 }]
+  Ewaycancdate;
+  @EndUserText.label: 'Eway Cancel Time'
+  @UI.lineItem: [{ position : 100  }]
+//   @UI.identification: [{ position : 100 }]
+  Ewaycanctime;
+ 
+}

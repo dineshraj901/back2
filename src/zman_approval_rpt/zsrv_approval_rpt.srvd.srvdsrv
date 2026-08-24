@@ -1,0 +1,5 @@
+@EndUserText.label: 'Service Definition - man approval report'
+define service ZSRV_APPROVAL_RPT {
+  expose ZC_APPROVAL_RPT;
+  expose ZC_CUST_RPT;
+}

@@ -1,0 +1,46 @@
+managed implementation in class ZBP_R_TESTING_TMG unique;
+//strict ( 2 );
+with draft;
+
+define behavior for ZR_TESTING_TMG alias ZrTestingTmg
+persistent table ZTESTING_TMG
+
+draft table ZTESTING_TMG_D
+etag master ChangeOn
+lock master total etag ChangeOn
+authorization master( global )
+{
+  field ( mandatory : create )
+   Slno;
+
+  field ( readonly )
+   CreatedBy,
+   ChangeOn,
+   ChangeBy;
+
+  field ( readonly : update )
+   Slno;
+
+
+  create;
+  update;
+  delete;
+
+  draft action Activate optimized;
+  draft action Discard;
+  draft action Edit;
+  draft action Resume;
+  draft determine action Prepare;
+  static action ExcelUpload deep parameter ZABS_EXCEL_UPLOAD ;
+
+  mapping for ZTESTING_TMG corresponding
+  {
+    Slno = SLNO;
+    Name = NAME;
+    CreatedBy = CREATED_BY;
+    CreatedOn = CREATED_ON;
+    ChangeOn = CHANGE_ON;
+    ChangeBy = CHANGE_BY;
+  }
+
+}

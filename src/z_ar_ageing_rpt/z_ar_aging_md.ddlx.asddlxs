@@ -1,0 +1,135 @@
+@Metadata.layer: #CORE
+
+//
+//@UI.headerInfo: {
+//    typeName:       'AR Aging Item',
+//    typeNamePlural: 'AR Aging Report',
+//    title:       { type: #STANDARD, value: 'Customer'     },
+//    description: { type: #STANDARD, value: 'CustomerName' }
+//}
+
+//@UI.presentationVariant: [{
+//    id:         'DEFAULT',
+//    sortOrder:  [{ by: 'Customer', direction: #ASC }],
+//    visualizations: [{ type: #AS_LINEITEM }],
+//    maxItems:   100000
+//}]
+//
+//
+//
+//@UI.selectionVariant: [{
+//    id:   'SV_DEFAULT',
+//    text: 'Default'
+//}]
+
+annotate entity Z_AgingDD_view
+    with 
+{
+  @UI.lineItem: [{ position: 10, importance: #HIGH, label: 'Customer Code' }]
+  Customer;
+
+  @UI.lineItem: [{ position: 20, importance: #HIGH, label: 'Customer Name' }]
+  CustomerName;
+
+  @UI.lineItem: [{ position: 30, label: 'Reconciliation Account' }]
+  GLAccount;
+
+  @UI.lineItem: [{ position: 40, label: 'Reconciliation Account Name' }]
+  GLAccountName;
+
+  @UI.lineItem: [{ position: 50, label: 'Project External ID' }]
+  ProjectElement;
+
+  @UI.lineItem: [{ position: 60, label: 'WBS Element Internal ID' }]
+  WBSElementInternalID;
+
+  @UI.lineItem: [{ position: 70, label: 'Profit Center' }]
+  ProfitCenter;
+
+  @UI.lineItem: [{ position: 80, importance: #HIGH, label: 'Company Code' }]
+  CompanyCode;
+
+  @UI.lineItem: [{ position: 90, label: 'Journal Entry' }]
+  AccountingDocument;
+
+  @UI.lineItem: [{ position: 100, label: 'Document Date' }]
+  DocumentDate;
+
+  @UI.lineItem: [{ position: 110, label: 'Posting Date' }]
+  PostingDate;
+
+  @UI.lineItem: [{ position: 120, importance: #HIGH, label: 'Net Due Date' }]
+  NetDueDate;
+
+  @UI.lineItem: [{ position: 130, label: 'Invoice Reference' }]
+  InvoiceReference;
+
+  @UI.lineItem: [{ position: 140, label: 'Document Type' }]
+  AccountingDocumentType;
+
+  @UI.lineItem: [{ position: 150, label: 'Payment Terms' }]
+  PaymentTerms;
+
+  @UI.lineItem: [{ position: 160, label: 'Spl GL Indicator' }]
+  SpecialGLCode;
+
+  @UI.lineItem: [{ position: 170, label: 'Baseline Date' }]
+  BaselineDate;
+
+  @UI.lineItem: [{ position: 180, label: 'Sales Order' }]
+  SalesDocument;
+
+  @UI.lineItem: [{ position: 190, label: 'Net Days' }]
+  NetDays;
+
+  @UI.lineItem: [{ position: 200, importance: #HIGH, label: 'Total Amount CC' }]
+  AmountInCC;
+
+  @UI.lineItem: [{ position: 210, label: 'Total Amount FC' }]
+  AmountInTransactionCurrency;
+
+  @UI.lineItem: [{ position: 220, label: 'Not Due' }]
+  NotDue;
+
+
+  // ── Aging Buckets ────────────────────────────────────
+
+  @UI.lineItem: [{ position: 230, importance: #HIGH, label: '0-15 Days' }]
+  Bucket_0_15Days;
+
+  @UI.lineItem: [{ position: 240, label: '15-30 Days' }]
+  Bucket_15_30Days;
+
+  @UI.lineItem: [{ position: 250, label: '30-45 Days' }]
+  Bucket_30_45Days;
+
+  @UI.lineItem: [{ position: 260, label: '45-60 Days' }]
+  Bucket_45_60Days;
+
+  @UI.lineItem: [{ position: 270, label: '60-90 Days' }]
+  Bucket_60_90Days;
+
+  @UI.lineItem: [{ position: 280, label: '90-120 Days' }]
+  Bucket_90_120Days;
+
+  @UI.lineItem: [{ position: 290, label: '120-180 Days' }]
+  Bucket_120_180Days;
+
+  @UI.lineItem: [{ position: 300, label: '180-270 Days' }]
+  Bucket_180_270Days;
+
+  @UI.lineItem: [{ position: 310, label: '270-365 Days' }]
+  Bucket_270_365Days;
+
+  @UI.lineItem: [{ position: 320, label: '1-2 Years' }]
+  Bucket_1_2Years;
+
+  @UI.lineItem: [{ position: 330, label: '2-3 Years' }]
+  Bucket_2_3Years;
+
+  @UI.lineItem: [{ position: 340, label: '3-5 Years' }]
+  Bucket_3_5Years;
+
+  @UI.lineItem: [{ position: 350, label: 'Above 5 Years' }]
+  Bucket_Above5Years;
+}

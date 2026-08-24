@@ -1,0 +1,4 @@
+@EndUserText.label: 'Sample service'
+define service Zsample_srv {
+  expose zc_test;
+}

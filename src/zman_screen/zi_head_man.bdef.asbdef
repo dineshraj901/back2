@@ -1,0 +1,104 @@
+unmanaged implementation in class zbp_i_head_man unique;
+//strict ( 2 );
+
+define behavior for ZI_HEAD_MAN //alias <alias_name>
+//late numbering
+lock master
+authorization master ( instance )
+//etag master <field_name>
+{
+  create ( authorization : global );
+  update;
+  delete;
+  field ( readonly ) Man, Banfn;
+  association _item { create; }
+  mapping for zman_master {
+  Banfn =  banfn;
+  ItemText = item_text;
+  Man = man;
+  PreBy = pre_by;
+  Reference = reference;
+  Remarks = remarks;
+  RepeatOrder = repeat_order;
+  cancel = cancel;
+  Reason = reason;
+
+  }
+}
+
+define behavior for ZI_ITEM_MAN //alias <alias_name>
+//late numbering
+lock dependent by _HEADER
+authorization dependent by _HEADER
+//etag master <field_name>
+{
+  update;
+  delete;
+  field ( readonly ) Man, Banfn, Rfqitem;
+  association _HEADER;
+  mapping for zman_master_item {
+  Man = man;
+  Banfn = banfn;
+  Rfqitem = rfqitem;
+  Plant = plant;
+  quotation = quotation;
+  Baseunit = baseunit;
+  Matnr = matnr;
+   Productname = productname;
+   Project = project;
+  Projectdescription = projectdescription;
+  PurchaseRequisition = purchase_requisition;
+  PurchaseRequisitionItem = purchase_requisition_item;
+  WbsElement = wbs_element;
+  LastPoNo = last_po_no;
+  OldPoPrice = old_po_price;
+  Supplier = supplier;
+   Suppliername = suppliername;
+   Targetamount = targetamount;
+   FinalRate = final_rate;
+     Quantity = quantity;
+     Netamount = netamount;
+     Deviation = deviation ;
+   QcVariation = qc_variation;
+  ApprovedVendor = approved_vendor;
+  ClientApprovedVendor = client_approved_vendor;
+  DeliveryRequiredDate = delivery_required_date;
+  DeliveryOfferedDate = delivery_offered_date;
+  OfferValidityDate = offer_validity_date;
+  LiquidetedDamages = liquideted_damages;
+  GuaranteeWarrantyPeriod = guarantee_warranty_period;
+   PriceVariation = price_variation;
+      SupplierCode = supplier_code;
+   SupplierDes = supplier_des;
+   Amount = amount;
+   SupplierRateUnit = supplier_rate_unit;
+   Recommened = recommened;
+   PaymentTerms = paymentterms;
+   PaymentTermsDescription = paymenttermsdesc;
+   TaxCode = taxcode;
+   TaxCodeDescription = taxcodedescription;
+   TaxAmount = taxamount;
+   discount_val = discount_val ;
+   discount_per = discount_per;
+   packing_per = packing_per;
+   packing_val = packing_val;
+   freight_per = freight_per;
+   freight_qty = freight_qty;
+   freight_val = freight_val;
+   testing_val  = testing_val;
+   inspection_val = inspection_val;
+   docchar_val = docchar_val;
+   loading_per = loading_per;
+   loading_val = loading_val;
+   cutting_per = cutting_per;
+   cutting_val = cutting_val;
+   weighment_per = weighment_per;
+   weighment_val = weighment_val;
+   other_charges = other_charges;
+   accountassignmentcategory = accountassignmentcategory;
+   suppcurr = suppcurr;
+
+  }
+
+
+}

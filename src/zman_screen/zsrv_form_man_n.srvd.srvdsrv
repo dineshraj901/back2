@@ -1,0 +1,8 @@
+@EndUserText.label: 'SERVICE FORM MAN NEW'
+@ObjectModel.leadingEntity: {
+    name: 'ZC_HEADER_MAN_N_FORM'
+}
+define service ZSRV_FORM_MAN_N {
+  expose ZC_HEADER_MAN_N_FORM;
+  expose ZC_ITEM_MAN_N_FORM;
+}

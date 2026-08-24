@@ -1,0 +1,8 @@
+@EndUserText.label: 'Custom table Data def'
+define service Z_PRA_CST_Data_Def {
+  expose Z_PRA_Projectionview;
+  expose ZC_PRA_APPROVAL;
+  expose ZC_PRA_APP_H;
+  expose ZC_PRA_APP_I;
+  expose ZC_PRA_REJECTION_HISTORY;
+}

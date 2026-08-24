@@ -1,0 +1,6 @@
+@EndUserText.label: 'ZC_MAN_PURGP_MAIN'
+@MappingRole: true
+define role ZC_MAN_PURGP_MAIN {
+  grant select on ZC_MAN_PURGP_MAIN
+  where INHERITING CONDITIONS FROM ENTITY ZR_MAN_PURGP_MAIN REPLACING { ROOT WITH _BaseEntity };
+}

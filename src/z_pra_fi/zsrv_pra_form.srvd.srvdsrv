@@ -1,0 +1,4 @@
+@EndUserText.label: 'Service Definition for PRA Form'
+define service ZSRV_PRA_FORM {
+  expose ZC_PRA_FORM;
+}
